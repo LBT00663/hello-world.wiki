@@ -1,8 +1,9 @@
-Welcome to the hello -world wiki!
-## This is my page# 
+# Welcome to My Wiki!# 
 
 ***
-`test`
+
+***
+`Testing` Testing `
 > Hello > 
 
 ## This is heading 2 ### 
