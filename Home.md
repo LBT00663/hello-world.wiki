@@ -1,10 +1,8 @@
 # Welcome to My Wiki!# 
 
 ***
-
-***
-`Testing` Testing `
-> Hello > 
+`Testing testing`
+> Hello
 
 ## This is heading 2 ### 
 ### This is heading 3 ### 
